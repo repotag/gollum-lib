@@ -4,6 +4,7 @@ require 'digest/md5'
 require 'digest/sha1'
 require 'ostruct'
 require 'pathname'
+require 'mime/types'
 
 if RUBY_PLATFORM.include?("wasm")
   DEFAULT_ADAPTER = 'isomorphic'
